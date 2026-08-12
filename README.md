@@ -17,7 +17,7 @@ A minimal `grep`-like command-line search tool written in Rust.
 Clone the repository and build with Cargo:
 
 ```bash
-git clone https://github.com/<your-username>/grepr.git
+git clone https://github.com/ibrahimMohamed124/grepr.git
 cd grepr
 cargo build --release
 ```
